@@ -1,0 +1,12 @@
+tenants.json
+suggestions.json
+__pycache__/
+*.pyc
+.git/
+.agents/
+.gemini/
+scratch/
+Dockerfile
+.dockerignore
+*.log
+*.md

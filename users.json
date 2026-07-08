@@ -1,0 +1,22 @@
+{
+    "users": [
+        {
+            "username": "ernan",
+            "password": "123",
+            "name": "Ernan Alves",
+            "status": "active"
+        },
+        {
+            "username": "vendas",
+            "password": "2026",
+            "name": "Vendas Hapvida",
+            "status": "active"
+        },
+        {
+            "username": "admin",
+            "password": "adminpassword2026",
+            "name": "Administrador",
+            "status": "active"
+        }
+    ]
+}

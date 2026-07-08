@@ -1,0 +1,263 @@
+{
+  "default": {
+    "name": "CRIE ASSESSORIA",
+    "logo_url": "",
+    "supervisor_phone": "5585996685192",
+    "pCodigoVendedor": "295000",
+    "pSenha": "202020",
+    "pIdSessao": "DERgUVfwmCejN4fTfGnkc5m0TnyCxV9o",
+    "pNoCache": "1003082639",
+    "pNome": "AMELS REPRESENTACOES LTDA",
+    "corretorUsuario": "105",
+    "corretorSenha": "202020",
+    "users": [
+      {
+        "username": "ernan",
+        "password": "123",
+        "name": "Ernan Alves",
+        "role": "master",
+        "status": "active"
+      },
+      {
+        "username": "vendas",
+        "password": "2026",
+        "name": "Vendas Hapvida",
+        "role": "sales",
+        "status": "active"
+      },
+      {
+        "username": "admin",
+        "password": "123",
+        "name": "Administrador",
+        "role": "master",
+        "status": "active"
+      },
+      {
+        "name": "Fernanda",
+        "role": "sales",
+        "username": "crie.fernanda",
+        "password": "123456",
+        "status": "active"
+      },
+      {
+        "username": "vendedor",
+        "password": "2026",
+        "name": "Vendas Corretora",
+        "role": "sales",
+        "status": "active"
+      },
+      {
+        "username": "master",
+        "password": "123",
+        "name": "Master Corretora",
+        "role": "master",
+        "status": "active"
+      }
+    ],
+    "queries_log": [
+      {
+        "timestamp": "2026-07-03 14:19:57",
+        "vendedor": "Ernan Alves",
+        "cnpj": "01012393356",
+        "tipo": "CPF",
+        "status": "REPIQUE",
+        "info": "ERNAN ALVES DA SILVA"
+      },
+      {
+        "timestamp": "2026-07-03 11:26:17",
+        "vendedor": "Vendas Hapvida",
+        "cnpj": "63401053353",
+        "tipo": "CPF",
+        "status": "REPIQUE",
+        "info": "HERBENIA DOS SANTOS MOREIRA RAMOS"
+      },
+      {
+        "timestamp": "2026-07-03 11:18:48",
+        "vendedor": "Vendas Hapvida",
+        "cnpj": "63401053353",
+        "tipo": "CPF",
+        "status": "REPIQUE",
+        "info": "HERBENIA DOS SANTOS MOREIRA RAMOS"
+      },
+      {
+        "timestamp": "2026-07-03 11:05:17",
+        "vendedor": "Vendas Hapvida",
+        "cnpj": "30489464890",
+        "tipo": "CPF",
+        "status": "REPIQUE",
+        "info": "VANESSA CANTONE DE SOUSA"
+      },
+      {
+        "timestamp": "2026-07-03 10:27:28",
+        "vendedor": "Ernan Alves",
+        "cnpj": "05634257000119",
+        "tipo": "CNPJ",
+        "status": "VERIFICAR_COMERCIAL",
+        "info": "Não identificada"
+      },
+      {
+        "timestamp": "2026-07-03 10:27:03",
+        "vendedor": "Ernan Alves",
+        "cnpj": "01012393356",
+        "tipo": "CPF",
+        "status": "REPIQUE",
+        "info": "ERNAN ALVES DA SILVA"
+      },
+      {
+        "timestamp": "2026-07-03 10:08:41",
+        "vendedor": "Ernan Alves",
+        "cnpj": "05634257000119",
+        "tipo": "CNPJ",
+        "status": "VERIFICAR_COMERCIAL",
+        "info": "Não identificada"
+      },
+      {
+        "timestamp": "2026-07-03 10:07:01",
+        "vendedor": "Ernan Alves",
+        "cnpj": "01012393356",
+        "tipo": "CPF",
+        "status": "REPIQUE",
+        "info": "ERNAN ALVES DA SILVA"
+      },
+      {
+        "timestamp": "2026-07-03 09:58:04",
+        "vendedor": "Ernan Alves",
+        "cnpj": "1012393356",
+        "tipo": "CPF",
+        "status": "LIVRE",
+        "info": "Nenhum histórico"
+      }
+    ],
+    "plan_details": {
+      "fixed_monthly": 150.0,
+      "cost_per_query": 0.05,
+      "status": "adimplente",
+      "due_date": "10/07/2026"
+    },
+    "invoices": [
+      {
+        "period": "Julho 2026",
+        "queries_count": 9,
+        "amount": 150.45,
+        "status": "pago",
+        "date_paid": "03/07/2026"
+      },
+      {
+        "period": "Junho 2026",
+        "queries_count": 0,
+        "amount": 150.0,
+        "status": "pago",
+        "date_paid": "10/06/2026"
+      }
+    ]
+  },
+  "1": {
+    "name": "DRV",
+    "logo_url": "",
+    "pCodigoVendedor": "",
+    "pSenha": "",
+    "pIdSessao": "",
+    "pNoCache": "",
+    "pNome": "AMELS REPRESENTACOES LTDA",
+    "corretorUsuario": "",
+    "corretorSenha": "",
+    "supervisor_phone": "",
+    "users": [
+      {
+        "username": "master",
+        "password": "123456",
+        "name": "Master Corretora",
+        "role": "master",
+        "status": "active"
+      },
+      {
+        "username": "vendedor",
+        "password": "123456",
+        "name": "Vendedor Corretora",
+        "role": "sales",
+        "status": "active"
+      },
+      {
+        "name": "Felipinho",
+        "role": "sales",
+        "username": "comercial",
+        "password": "123456",
+        "status": "active"
+      }
+    ],
+    "queries_log": [],
+    "plan_details": {
+      "fixed_monthly": 150.0,
+      "cost_per_query": 0.05,
+      "status": "adimplente",
+      "due_date": "10/07/2026"
+    },
+    "invoices": [
+      {
+        "period": "Julho 2026",
+        "queries_count": 0,
+        "amount": 150.0,
+        "status": "pago",
+        "date_paid": "04/07/2026"
+      },
+      {
+        "period": "Junho 2026",
+        "queries_count": 0,
+        "amount": 150.0,
+        "status": "pago",
+        "date_paid": "10/06/2026"
+      }
+    ]
+  },
+  "2": {
+    "name": "APOSTESEG",
+    "logo_url": "",
+    "pCodigoVendedor": "",
+    "pSenha": "",
+    "pIdSessao": "",
+    "pNoCache": "",
+    "pNome": "",
+    "corretorUsuario": "",
+    "corretorSenha": "",
+    "supervisor_phone": "",
+    "users": [
+      {
+        "username": "master",
+        "password": "123456",
+        "name": "Master Corretora",
+        "role": "master",
+        "status": "active"
+      },
+      {
+        "username": "vendedor",
+        "password": "123456",
+        "name": "Vendedor Corretora",
+        "role": "sales",
+        "status": "active"
+      }
+    ],
+    "queries_log": [],
+    "plan_details": {
+      "fixed_monthly": 150.0,
+      "cost_per_query": 0.05,
+      "status": "adimplente",
+      "due_date": "10/07/2026"
+    },
+    "invoices": [
+      {
+        "period": "Julho 2026",
+        "queries_count": 0,
+        "amount": 150.0,
+        "status": "pago",
+        "date_paid": "04/07/2026"
+      },
+      {
+        "period": "Junho 2026",
+        "queries_count": 0,
+        "amount": 150.0,
+        "status": "pago",
+        "date_paid": "10/06/2026"
+      }
+    ]
+  }
+}
